@@ -26,7 +26,7 @@
 
 ### Sync grades to Quercus
 ![Sync](https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Instructor/SyncGrades.png)
-1. Navigate to `Grades` tab
+1. Navigate to the `Grades` tab
 2. Make sure all assignment (and every part) are given a grade
 3. Click on `Sync grades with LMS`
 4. Wait for job to be done
