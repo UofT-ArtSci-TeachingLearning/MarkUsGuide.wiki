@@ -1,6 +1,3 @@
-# MarkUs Instructor Guide
-## Grading
-
 ### Collecting Submissions
 1. Navigate to the `Assignment` tab
 2. Select the desired assignment
