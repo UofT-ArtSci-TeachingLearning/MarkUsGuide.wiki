@@ -2,4 +2,4 @@
 
 ## Content
 1. Student User Guide
-2. [Instructor Grading Guide](Instructor/Grading.md)
+2. [Instructor Grading Guide](https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/wiki/Grading-Guide)
