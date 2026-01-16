@@ -14,7 +14,7 @@
 ### Autotesting Submissions
 ![Select All Students](https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Instructor/SelectAll.png)
 1. Select all students
-2. Click on `Run Tests` button
+2. Click on the `Run Tests` button
 3. Wait for the tests to complete
 
 ### Create Gradebook Item to Quercus
