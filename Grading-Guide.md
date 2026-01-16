@@ -4,7 +4,7 @@
 ### Collecting Submissions
 1. Navigate to the `Assignment` tab
 2. Select the desired assignment
-3. Click on `Submissions` tab
+3. Click on the `Submissions` tab
 4. Click on the checkbox next to Group in the table to select all students
 ![Select All Students](https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Instructor/SelectAll.png)
 5. Click on `Collect Submissions`
