@@ -32,3 +32,11 @@ Once you have uploaded your submission to MarkUs, there are automated tests that
 1. Click the `Automated Testing` tab.
 2. Click button `Run tests` and wait several seconds while the test is run.
 3. If you don't see the test results, reload the webpage.
+
+**Note**: The test results should be either a pass or fail.
+<img src='https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Images/Pass1.png' width="359">
+<img src='https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Images/Fail1.png' width="359">
+
+With the results, you can expand to get more information about the reason for pass or fail.
+<img src='https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Images/Pass2.png' width="359">
+<img src='https://github.com/UofT-ArtSci-TeachingLearning/MarkUsGuide/blob/main/Images/Fail2.png' width="359">
